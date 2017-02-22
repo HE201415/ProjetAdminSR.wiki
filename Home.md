@@ -3,9 +3,9 @@ Welcome to the ProjetAdminSR wiki!
 
 Contacts:
 
-Juhani Eerola (Tel: 0489 619 157 e-mail: juhani.o.eerola@gmail.com)
+Juhani Eerola 
 
-Jean-Luc Muteba (Tel: 0487 251 289 e-mail:
+Jean-Luc Muteba 
 
 Cedric Lambain
 
