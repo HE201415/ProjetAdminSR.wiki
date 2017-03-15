@@ -1,0 +1,1 @@
+L'entreprise WoodyToys veut remplacer son infrastructure réseau. Il attend de nous un site statique, www.wt18.ephec-ti.be qui présente l'entreprise et ses produits, un site dynamique, b2b.wt18.ephec-ti.be qui permet de passer des commandes et dernièrement un site uniquement accessible en interne, intranet.wt18.ephec-ti.be.
