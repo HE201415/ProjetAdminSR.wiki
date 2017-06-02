@@ -7,7 +7,7 @@ chmod -R 755 /var/www
 
 
 vi /var/www/wt18/index.html
-"<html>
+    <html>
     <head>
 		<meta charset="utf-8">
 		<title>WoodyToys groupe 18</title>
@@ -38,11 +38,11 @@ vi /var/www/wt18/index.html
 	<footer>
 	    <h3>Contact us at mail.wt18.ephec-ti.be!</h3>
 	</footer>
-</html>"
+</html>
 
 
 vi /var/www/intranet/index.html
-<html>
+    <html>
   <head>
     <title>Test intranet!</title>
   </head>
