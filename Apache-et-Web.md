@@ -42,25 +42,25 @@ vi /var/www/wt18/index.html
 
 
 vi /var/www/intranet/index.html
-    <html>
-  <head>
-    <title>Test intranet!</title>
-  </head>
-  <body>
-   <h1>Employees Only!</h1>
-  </body>
-</html>
+>     <html>
+>   <head>
+>     <title>Test intranet!</title>
+>   </head>
+>   <body>
+>    <h1>Employees Only!</h1>
+>   </body>
+> </html>
 
 
 vi /var/www/b2b/index.html
-<html>
-  <head>
-    <title>Test b2b!</title>
-  </head>
-  <body>
-   <h1>Test b2b working</h1>
-  </body>
-</html>
+> <html>
+>   <head>
+>     <title>Test b2b!</title>
+>   </head>
+>   <body>
+>    <h1>Test b2b working</h1>
+>   </body>
+> </html>
 
 
 vi /etc/apache2/sites-available/wt18.ephec-ti.be.conf
