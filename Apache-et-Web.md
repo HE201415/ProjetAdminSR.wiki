@@ -30,13 +30,13 @@ vi /var/www/wt18/index.html
 > 		</style>
 > 	</head>
 > 	<body>
-> 		<h1>WoodyToys</h1>
-> 		<h2>Finest Craftmanship<br>Since 1974</h2>
+> 		`<h1>WoodyToys</h1>`
+> 		`<h2>Finest Craftmanship<br>Since 1974</h2>`
 > 	
 > 
 >     </body>
 > 	<footer>
-> 	    <h3>Contact us at mail.wt18.ephec-ti.be!</h3>
+> 	    `<h3>Contact us at mail.wt18.ephec-ti.be!</h3>`
 > 	</footer>
 > </html>
 
