@@ -1,5 +1,7 @@
 sudo docker run --name b2b -e MYSQL_ROOT_PASSWORD=7410 -d -p 3306:3306 mysql:latest
 
+docker run --name app-container-name --link b2b:mysql -d app-that-uses-mysql
+
 sudo docker exec -it <container_id /bin/bash
 
 mysql -u root -p
